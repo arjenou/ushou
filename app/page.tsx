@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import LiveStreamCarousel from "./components/livestream-carousel"
 import TalentCarousel from "./components/talent-carousel"
-import CaseStudyCard from "./components/case-study-card"
+// import CaseStudyCard from "./components/case-study-card"
 import Navigation from "./components/navigation"
 import ServiceProcess from "./components/service-process"
 import LiveCommerceFlow from "./components/live-commerce-flow"
@@ -198,7 +198,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Case Study */}
+      {/* Case Study (temporarily hidden)
       <section id="case-studies" className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
@@ -207,6 +207,7 @@ export default function HomePage() {
           <CaseStudyCard />
         </div>
       </section>
+      */}
 
       {/* Lecture & Experiment Examples */}
       <section className="py-20 bg-gradient-to-br from-purple-50 to-pink-50">

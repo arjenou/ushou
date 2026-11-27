@@ -41,12 +41,14 @@ export default function Navigation() {
             >
               事業内容
             </button>
+            {/*
             <button
               onClick={() => scrollToSection("case-studies")}
               className="text-gray-700 hover:text-purple-600 transition-colors"
             >
               実例紹介
             </button>
+            */}
             <Button onClick={() => scrollToSection("contact")} className="bg-cyan-400 hover:bg-cyan-500 text-white">
               お問い合わせ
             </Button>
@@ -74,12 +76,14 @@ export default function Navigation() {
               >
                 事業内容
               </button>
+              {/*
               <button
                 onClick={() => scrollToSection("case-studies")}
                 className="text-left text-gray-700 hover:text-purple-600 transition-colors py-2"
               >
                 実例紹介
               </button>
+              */}
               <Button
                 onClick={() => scrollToSection("contact")}
                 className="bg-cyan-400 hover:bg-cyan-500 text-white w-full"
