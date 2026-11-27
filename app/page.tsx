@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge"
 import LiveStreamCarousel from "./components/livestream-carousel"
 import TalentCarousel from "./components/talent-carousel"
-import CaseStudiesCarousel from "./components/case-studies-carousel"
+import CaseStudyCard from "./components/case-study-card"
 import Navigation from "./components/navigation"
 import ServiceProcess from "./components/service-process"
 import LiveCommerceFlow from "./components/live-commerce-flow"
@@ -198,13 +198,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Case Studies - Carousel */}
+      {/* Case Study */}
       <section id="case-studies" className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">事例紹介</h2>
           </div>
-          <CaseStudiesCarousel />
+          <CaseStudyCard />
         </div>
       </section>
 
