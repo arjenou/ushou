@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { cn } from "@/lib/utils"
 import { CaseStudyLightbox } from "./case-study-lightbox"
 
 // 成功事例数据
@@ -24,7 +25,6 @@ const caseStudies = [
     {
         id: 2,
         name: "ANTON",
-        image: "/images/success/s3.jpg",
         title: "ブランドコラボレーション",
         description: "モデル×自社ブランドの認知度向上",
         badge: "ブランド連携",
@@ -36,7 +36,6 @@ const caseStudies = [
     {
         id: 3,
         name: "hinoenma",
-        image: "/images/success/s2.jpg",
         title: "マルチプラットフォーム",
         description: "複数プラットフォームでの総合成長支援",
         badge: "総合支援",
@@ -156,11 +155,10 @@ export default function CaseStudiesCarousel() {
                             className="flex-shrink-0 px-4"
                             style={{ width: `${100 / visibleCount}%` }}
                         >
-                            <Card className="hover:shadow-lg transition-shadow h-full">
+                            <Card className={cn("hover:shadow-lg transition-shadow h-full", !caseStudy.image && "flex flex-col justify-center")}>
                                 <CardHeader className="text-center">
                                     <CardDescription className="text-lg font-medium">{caseStudy.title}</CardDescription>
                                     <CardTitle className="text-xl mb-4">{caseStudy.name}</CardTitle>
-                                    {/* 修改图片为矩形，等比例缩放 */}
                                     <div className="flex justify-center mb-4">
                                         <CaseStudyLightbox
                                             image={caseStudy.image}
@@ -185,7 +183,8 @@ export default function CaseStudiesCarousel() {
             <Button
                 variant="outline"
                 size="icon"
-                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
+                aria-label="前の事例"
+                className="absolute inset-y-0 left-4 my-auto bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
                 onClick={goToPrevious}
             >
                 <ChevronLeft className="h-4 w-4" />
@@ -194,7 +193,8 @@ export default function CaseStudiesCarousel() {
             <Button
                 variant="outline"
                 size="icon"
-                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
+                aria-label="次の事例"
+                className="absolute inset-y-0 right-4 my-auto bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
                 onClick={goToNext}
             >
                 <ChevronRight className="h-4 w-4" />

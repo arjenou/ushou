@@ -7,23 +7,11 @@ import Image from "next/image"
 
 // 实际艺人数据
 const talents = [
-  // {
-  //   id: 1,
-  //   name: "陽葵ひまり",
-  //   image: "/images/artists/artist1.jpg",
-  //   category: "ライバー",
-  // },
   {
     id: 1,
     name: "ANTON",
     image: "/images/artists/artist2.jpg",
     category: "ポッドキャスター",
-  },
-  {
-    id: 2,
-    name: "hinoenma",
-    image: "/images/artists/artist3.jpg",
-    category: "モデル",
   },
   {
     id: 3,
@@ -37,22 +25,10 @@ const talents = [
     image: "/images/artists/artist5.jpg",
     category: "ライバー",
   },
-  // {
-  //   id: 6,
-  //   name: "Ryo",
-  //   image: "/images/artists/artist6.jpg",
-  //   category: "モデル",
-  // },
   {
     id: 5,
     name: "Mika",
     image: "/images/artists/artist7.jpg",
-    category: "ダンサー",
-  },
-  {
-    id: 6,
-    name: "Mika",
-    image: "/images/artists/artist8.jpg",
     category: "ダンサー",
   },
   {
@@ -156,7 +132,8 @@ export default function TalentCarousel() {
       <Button
         variant="outline"
         size="icon"
-        className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
+        aria-label="前のアーティスト"
+        className="absolute inset-y-0 left-4 my-auto bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
         onClick={goToPrevious}
       >
         <ChevronLeft className="h-4 w-4" />
@@ -165,7 +142,8 @@ export default function TalentCarousel() {
       <Button
         variant="outline"
         size="icon"
-        className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
+        aria-label="次のアーティスト"
+        className="absolute inset-y-0 right-4 my-auto bg-white/90 hover:bg-white shadow-lg z-10 rounded-full"
         onClick={goToNext}
       >
         <ChevronRight className="h-4 w-4" />
